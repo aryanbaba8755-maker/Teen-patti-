@@ -8,7 +8,7 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, ContextTypes
 
 # ---------------- CONFIGURATION ----------------
-TOKEN = "8813546721:AAG5fiJSoK88-ysEgZnpzV72GQ7KkDDdS_s"
+TOKEN = os.getenv("BOT_TOKEN_TEEN_PATTI", "8813546721:AAG5fiJSoK88-ysEgZnpzV72GQ7KkDDdS_...")
 OWNER_ID = 2107169286
 
 app = Flask(__name__)
